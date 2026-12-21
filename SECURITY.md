@@ -1,6 +1,6 @@
 # Security Scan Report
 
-**Generated:** 2026-12-15 06:17 UTC  
+**Generated:** 2026-12-21 18:45 UTC  
 **Skills scanned:** 138  
 **Total findings:** 505  
 **Critical:** 68 | **High:** 18 | **Safe skills:** 107/138
@@ -9,26 +9,26 @@
 
 | Skill | Severity | Findings | Safe | Duration |
 |-------|----------|----------|------|----------|
-| autoskill | 🔴 CRITICAL | 9 | ❌ | 3.6s |
-| citation-management | 🔴 CRITICAL | 10 | ❌ | 1.1s |
-| clinical-decision-support | 🔴 CRITICAL | 6 | ❌ | 5.3s |
-| clinical-reports | 🔴 CRITICAL | 6 | ❌ | 2.7s |
-| hypothesis-generation | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| infographics | 🔴 CRITICAL | 6 | ❌ | 0.4s |
-| latex-posters | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| literature-review | 🔴 CRITICAL | 6 | ❌ | 1.8s |
-| markitdown | 🔴 CRITICAL | 7 | ❌ | 1.6s |
-| peer-review | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| pptx-posters | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| research-grants | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| research-lookup | 🔴 CRITICAL | 12 | ❌ | 3.5s |
-| scholar-evaluation | 🔴 CRITICAL | 6 | ❌ | 1.0s |
-| scientific-critical-thinking | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| scientific-schematics | 🔴 CRITICAL | 6 | ❌ | 0.3s |
-| scientific-slides | 🔴 CRITICAL | 10 | ❌ | 1.9s |
-| scientific-writing | 🔴 CRITICAL | 6 | ❌ | 1.0s |
-| treatment-plans | 🔴 CRITICAL | 6 | ❌ | 3.0s |
-| venue-templates | 🔴 CRITICAL | 6 | ❌ | 1.9s |
+| autoskill | 🔴 CRITICAL | 9 | ❌ | 7.5s |
+| citation-management | 🔴 CRITICAL | 10 | ❌ | 2.2s |
+| clinical-decision-support | 🔴 CRITICAL | 6 | ❌ | 11.1s |
+| clinical-reports | 🔴 CRITICAL | 6 | ❌ | 5.4s |
+| hypothesis-generation | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| infographics | 🔴 CRITICAL | 6 | ❌ | 0.7s |
+| latex-posters | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| literature-review | 🔴 CRITICAL | 6 | ❌ | 3.6s |
+| markitdown | 🔴 CRITICAL | 7 | ❌ | 3.1s |
+| peer-review | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| pptx-posters | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| research-grants | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| research-lookup | 🔴 CRITICAL | 12 | ❌ | 7.1s |
+| scholar-evaluation | 🔴 CRITICAL | 6 | ❌ | 2.0s |
+| scientific-critical-thinking | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| scientific-schematics | 🔴 CRITICAL | 6 | ❌ | 0.6s |
+| scientific-slides | 🔴 CRITICAL | 10 | ❌ | 3.8s |
+| scientific-writing | 🔴 CRITICAL | 6 | ❌ | 2.1s |
+| treatment-plans | 🔴 CRITICAL | 6 | ❌ | 5.9s |
+| venue-templates | 🔴 CRITICAL | 6 | ❌ | 3.9s |
 | esm | 🟠 HIGH | 2 | ❌ | 0.0s |
 | geomaster | 🟠 HIGH | 4 | ❌ | 0.0s |
 | modal | 🟠 HIGH | 6 | ❌ | 0.0s |
@@ -42,11 +42,11 @@
 | transformers | 🟠 HIGH | 2 | ❌ | 0.0s |
 | exa-search | 🟡 MEDIUM | 3 | ✅ | 0.0s |
 | imaging-data-commons | 🟡 MEDIUM | 2 | ✅ | 0.0s |
-| labarchive-integration | 🟡 MEDIUM | 4 | ✅ | 1.7s |
-| open-notebook | 🟡 MEDIUM | 16 | ✅ | 1.3s |
-| phylogenetics | 🟡 MEDIUM | 5 | ✅ | 0.8s |
+| labarchive-integration | 🟡 MEDIUM | 4 | ✅ | 3.5s |
+| open-notebook | 🟡 MEDIUM | 16 | ✅ | 2.6s |
+| phylogenetics | 🟡 MEDIUM | 5 | ✅ | 1.6s |
 | protocolsio-integration | 🟡 MEDIUM | 3 | ✅ | 0.0s |
-| pymatgen | 🟡 MEDIUM | 2 | ✅ | 1.8s |
+| pymatgen | 🟡 MEDIUM | 2 | ✅ | 3.8s |
 | adaptyv | ⚪ INFO | 1 | ✅ | 0.0s |
 | aeon | ⚪ INFO | 1 | ✅ | 0.0s |
 | anndata | ⚪ INFO | 1 | ✅ | 0.0s |
@@ -56,7 +56,7 @@
 | bgpt-paper-search | ⚪ INFO | 1 | ✅ | 0.0s |
 | bids | ⚪ INFO | 2 | ✅ | 0.0s |
 | biopython | ⚪ INFO | 1 | ✅ | 0.0s |
-| bioservices | ⚪ INFO | 1 | ✅ | 4.2s |
+| bioservices | ⚪ INFO | 1 | ✅ | 8.8s |
 | cellxgene-census | ⚪ INFO | 1 | ✅ | 0.0s |
 | cirq | ⚪ INFO | 1 | ✅ | 0.0s |
 | cobrapy | ⚪ INFO | 1 | ✅ | 0.0s |
@@ -64,88 +64,88 @@
 | dask | ⚪ INFO | 1 | ✅ | 0.0s |
 | database-lookup | ⚪ INFO | 1 | ✅ | 0.0s |
 | datamol | ⚪ INFO | 1 | ✅ | 0.0s |
-| deepchem | ⚪ INFO | 1 | ✅ | 1.5s |
-| deeptools | ⚪ INFO | 1 | ✅ | 0.7s |
+| deepchem | ⚪ INFO | 1 | ✅ | 2.9s |
+| deeptools | ⚪ INFO | 1 | ✅ | 1.4s |
 | depmap | ⚪ INFO | 1 | ✅ | 0.0s |
 | dhdna-profiler | ⚪ INFO | 1 | ✅ | 0.0s |
-| diffdock | ⚪ INFO | 1 | ✅ | 2.2s |
+| diffdock | ⚪ INFO | 1 | ✅ | 4.5s |
 | dnanexus-integration | ⚪ INFO | 1 | ✅ | 0.0s |
-| docx | ⚪ INFO | 1 | ✅ | 2.6s |
-| etetoolkit | ⚪ INFO | 1 | ✅ | 1.2s |
-| exploratory-data-analysis | ⚪ INFO | 1 | ✅ | 1.6s |
+| docx | ⚪ INFO | 1 | ✅ | 5.3s |
+| etetoolkit | ⚪ INFO | 1 | ✅ | 2.4s |
+| exploratory-data-analysis | ⚪ INFO | 1 | ✅ | 3.3s |
 | flowio | ⚪ INFO | 1 | ✅ | 0.0s |
 | fluidsim | ⚪ INFO | 1 | ✅ | 0.0s |
-| generate-image | ⚪ INFO | 1 | ✅ | 0.7s |
+| generate-image | ⚪ INFO | 1 | ✅ | 1.5s |
 | geniml | ⚪ INFO | 1 | ✅ | 0.0s |
 | geopandas | ⚪ INFO | 1 | ✅ | 0.0s |
-| get-available-resources | ⚪ INFO | 1 | ✅ | 1.0s |
-| gget | ⚪ INFO | 1 | ✅ | 1.5s |
+| get-available-resources | ⚪ INFO | 1 | ✅ | 2.1s |
+| gget | ⚪ INFO | 1 | ✅ | 3.1s |
 | ginkgo-cloud-lab | ⚪ INFO | 1 | ✅ | 0.0s |
 | glycoengineering | ⚪ INFO | 1 | ✅ | 0.0s |
 | gtars | ⚪ INFO | 1 | ✅ | 0.0s |
 | histolab | ⚪ INFO | 1 | ✅ | 0.0s |
-| hugging-science | ⚪ INFO | 1 | ✅ | 0.9s |
+| hugging-science | ⚪ INFO | 1 | ✅ | 1.8s |
 | hypogenic | ⚪ INFO | 1 | ✅ | 0.0s |
-| iso-13485-certification | ⚪ INFO | 1 | ✅ | 0.2s |
+| iso-13485-certification | ⚪ INFO | 1 | ✅ | 0.4s |
 | lamindb | ⚪ INFO | 1 | ✅ | 0.0s |
 | latchbio-integration | ⚪ INFO | 1 | ✅ | 0.0s |
 | markdown-mermaid-writing | ⚪ INFO | 1 | ✅ | 0.0s |
-| market-research-reports | ⚪ INFO | 1 | ✅ | 0.6s |
+| market-research-reports | ⚪ INFO | 1 | ✅ | 1.2s |
 | matchms | ⚪ INFO | 1 | ✅ | 0.0s |
 | matlab | ⚪ INFO | 1 | ✅ | 0.0s |
-| matplotlib | ⚪ INFO | 1 | ✅ | 2.2s |
-| medchem | ⚪ INFO | 1 | ✅ | 1.4s |
+| matplotlib | ⚪ INFO | 1 | ✅ | 4.6s |
+| medchem | ⚪ INFO | 1 | ✅ | 2.8s |
 | molecular-dynamics | ⚪ INFO | 1 | ✅ | 0.0s |
 | molfeat | ⚪ INFO | 1 | ✅ | 0.0s |
 | networkx | ⚪ INFO | 1 | ✅ | 0.0s |
 | neurokit2 | ⚪ INFO | 1 | ✅ | 0.0s |
-| neuropixels-analysis | ⚪ INFO | 1 | ✅ | 2.3s |
+| neuropixels-analysis | ⚪ INFO | 1 | ✅ | 4.7s |
 | omero-integration | ⚪ INFO | 1 | ✅ | 0.0s |
-| opentrons-integration | ⚪ INFO | 1 | ✅ | 0.5s |
+| opentrons-integration | ⚪ INFO | 1 | ✅ | 0.9s |
 | optimize-for-gpu | ⚪ INFO | 1 | ✅ | 0.0s |
 | paper-lookup | ⚪ INFO | 1 | ✅ | 0.0s |
 | paperzilla | ⚪ INFO | 1 | ✅ | 0.0s |
 | parallel-web | ⚪ INFO | 1 | ✅ | 0.0s |
-| pdf | ⚪ INFO | 1 | ✅ | 2.7s |
+| pdf | ⚪ INFO | 1 | ✅ | 5.5s |
 | pennylane | ⚪ INFO | 1 | ✅ | 0.0s |
 | polars-bio | ⚪ INFO | 1 | ✅ | 0.0s |
-| pptx | ⚪ INFO | 1 | ✅ | 4.4s |
-| primekg | ⚪ INFO | 1 | ✅ | 0.5s |
-| pufferlib | ⚪ INFO | 1 | ✅ | 0.6s |
+| pptx | ⚪ INFO | 1 | ✅ | 9.1s |
+| primekg | ⚪ INFO | 1 | ✅ | 1.2s |
+| pufferlib | ⚪ INFO | 1 | ✅ | 1.3s |
 | pydeseq2 | ⚪ INFO | 1 | ✅ | 0.0s |
-| pydicom | ⚪ INFO | 1 | ✅ | 0.6s |
+| pydicom | ⚪ INFO | 1 | ✅ | 1.2s |
 | pyhealth | ⚪ INFO | 1 | ✅ | 0.0s |
 | pylabrobot | ⚪ INFO | 1 | ✅ | 0.0s |
-| pymc | ⚪ INFO | 1 | ✅ | 2.7s |
-| pymoo | ⚪ INFO | 1 | ✅ | 0.6s |
+| pymc | ⚪ INFO | 1 | ✅ | 5.5s |
+| pymoo | ⚪ INFO | 1 | ✅ | 1.2s |
 | pyopenms | ⚪ INFO | 1 | ✅ | 0.0s |
 | pysam | ⚪ INFO | 1 | ✅ | 0.0s |
-| pytdc | ⚪ INFO | 1 | ✅ | 1.8s |
+| pytdc | ⚪ INFO | 1 | ✅ | 3.8s |
 | pyzotero | ⚪ INFO | 1 | ✅ | 0.0s |
 | qiskit | ⚪ INFO | 1 | ✅ | 0.0s |
-| rdkit | ⚪ INFO | 1 | ✅ | 1.6s |
+| rdkit | ⚪ INFO | 1 | ✅ | 3.3s |
 | rowan | ⚪ INFO | 1 | ✅ | 0.0s |
-| scanpy | ⚪ INFO | 1 | ✅ | 0.4s |
+| scanpy | ⚪ INFO | 1 | ✅ | 0.9s |
 | scientific-brainstorming | ⚪ INFO | 1 | ✅ | 0.0s |
-| scientific-visualization | ⚪ INFO | 1 | ✅ | 1.1s |
+| scientific-visualization | ⚪ INFO | 1 | ✅ | 2.2s |
 | scikit-bio | ⚪ INFO | 1 | ✅ | 0.0s |
-| scikit-learn | ⚪ INFO | 1 | ✅ | 1.2s |
+| scikit-learn | ⚪ INFO | 1 | ✅ | 2.5s |
 | scikit-survival | ⚪ INFO | 1 | ✅ | 0.0s |
 | scvelo | ⚪ INFO | 1 | ✅ | 0.0s |
 | scvi-tools | ⚪ INFO | 1 | ✅ | 0.0s |
 | seaborn | ⚪ INFO | 1 | ✅ | 0.0s |
 | shap | ⚪ INFO | 1 | ✅ | 0.0s |
-| simpy | ⚪ INFO | 1 | ✅ | 0.3s |
-| stable-baselines3 | ⚪ INFO | 1 | ✅ | 0.4s |
-| statistical-analysis | ⚪ INFO | 1 | ✅ | 1.3s |
+| simpy | ⚪ INFO | 1 | ✅ | 0.6s |
+| stable-baselines3 | ⚪ INFO | 1 | ✅ | 0.8s |
+| statistical-analysis | ⚪ INFO | 1 | ✅ | 2.8s |
 | statsmodels | ⚪ INFO | 1 | ✅ | 0.0s |
 | tiledbvcf | ⚪ INFO | 1 | ✅ | 0.0s |
-| timesfm-forecasting | ⚪ INFO | 1 | ✅ | 5.8s |
+| timesfm-forecasting | ⚪ INFO | 1 | ✅ | 12.1s |
 | umap-learn | ⚪ INFO | 1 | ✅ | 0.0s |
 | usfiscaldata | ⚪ INFO | 1 | ✅ | 0.0s |
 | vaex | ⚪ INFO | 1 | ✅ | 0.0s |
 | what-if-oracle | ⚪ INFO | 1 | ✅ | 0.0s |
-| xlsx | ⚪ INFO | 1 | ✅ | 2.4s |
+| xlsx | ⚪ INFO | 1 | ✅ | 5.0s |
 | zarr-python | ⚪ INFO | 1 | ✅ | 0.0s |
 
 ## Detailed Findings
@@ -154,11 +154,11 @@
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 7 files
   > Environment variable access with network calls in scripts/run.py, scripts/backends.py, scripts/doctor.py
-  > **Remediation:** Review data flow across files: tests/test_run.py, scripts/doctor.py, scripts/backends.py, tests/test_backends.py, tests/test_fetch_window.py, tests/test_e2e.py, scripts/run.py
+  > **Remediation:** Review data flow across files: scripts/doctor.py, scripts/backends.py, scripts/run.py, tests/test_e2e.py, tests/test_run.py, tests/test_fetch_window.py, tests/test_backends.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 8 files
-  > Multi-file exfiltration chain detected: scripts/run.py, scripts/backends.py, scripts/doctor.py collect data → tests/smoke_lmstudio.py, scripts/run.py → tests/test_backends.py, tests/test_e2e.py, tests/test_fetch_window.py, tests/test_run.py, scripts/run.py, scripts/backends.py, scripts/doctor.py transmit to network
-  > **Remediation:** Review data flow across files: tests/test_e2e.py, tests/test_run.py, scripts/doctor.py, tests/smoke_lmstudio.py, tests/test_backends.py, tests/test_fetch_window.py, scripts/backends.py, scripts/run.py
+  > Multi-file exfiltration chain detected: scripts/run.py, scripts/backends.py, scripts/doctor.py collect data → tests/smoke_lmstudio.py, scripts/run.py → tests/test_e2e.py, tests/test_fetch_window.py, tests/test_backends.py, tests/test_run.py, scripts/run.py, scripts/backends.py, scripts/doctor.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/doctor.py, scripts/backends.py, scripts/run.py, tests/test_e2e.py, tests/smoke_lmstudio.py, tests/test_run.py, tests/test_fetch_window.py, tests/test_backends.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -198,12 +198,12 @@
 ### citation-management — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 6 files
-  > Environment variable access with network calls in scripts/search_pubmed.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py, scripts/extract_metadata.py
-  > **Remediation:** Review data flow across files: scripts/validate_citations.py, scripts/extract_metadata.py, scripts/generate_schematic_ai.py, scripts/search_pubmed.py, scripts/generate_schematic.py, scripts/doi_to_bibtex.py
+  > Environment variable access with network calls in scripts/extract_metadata.py, scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/search_pubmed.py
+  > **Remediation:** Review data flow across files: scripts/doi_to_bibtex.py, scripts/validate_citations.py, scripts/search_pubmed.py, scripts/extract_metadata.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 6 files
-  > Multi-file exfiltration chain detected: scripts/search_pubmed.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py, scripts/extract_metadata.py collect data → scripts/generate_schematic_ai.py → scripts/doi_to_bibtex.py, scripts/search_pubmed.py, scripts/generate_schematic_ai.py, scripts/validate_citations.py, scripts/extract_metadata.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/validate_citations.py, scripts/extract_metadata.py, scripts/generate_schematic_ai.py, scripts/search_pubmed.py, scripts/generate_schematic.py, scripts/doi_to_bibtex.py
+  > Multi-file exfiltration chain detected: scripts/extract_metadata.py, scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/search_pubmed.py collect data → scripts/generate_schematic_ai.py → scripts/extract_metadata.py, scripts/doi_to_bibtex.py, scripts/generate_schematic_ai.py, scripts/search_pubmed.py, scripts/validate_citations.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/doi_to_bibtex.py, scripts/validate_citations.py, scripts/search_pubmed.py, scripts/extract_metadata.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -248,12 +248,12 @@
 ### clinical-decision-support — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -278,12 +278,12 @@
 ### clinical-reports — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -308,12 +308,12 @@
 ### hypothesis-generation — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -338,11 +338,11 @@
 ### infographics — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_infographic_ai.py, scripts/generate_infographic.py
+  > Environment variable access with network calls in scripts/generate_infographic.py, scripts/generate_infographic_ai.py
   > **Remediation:** Review data flow across files: scripts/generate_infographic.py, scripts/generate_infographic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_infographic_ai.py, scripts/generate_infographic.py collect data → scripts/generate_infographic_ai.py → scripts/generate_infographic_ai.py transmit to network
+  > Multi-file exfiltration chain detected: scripts/generate_infographic.py, scripts/generate_infographic_ai.py collect data → scripts/generate_infographic_ai.py → scripts/generate_infographic_ai.py transmit to network
   > **Remediation:** Review data flow across files: scripts/generate_infographic.py, scripts/generate_infographic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
@@ -368,12 +368,12 @@
 ### latex-posters — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -398,12 +398,12 @@
 ### literature-review — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 3 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/verify_citations.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/verify_citations.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 3 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/verify_citations.py, scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/verify_citations.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py, scripts/verify_citations.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/verify_citations.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -428,11 +428,11 @@
 ### markitdown — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 3 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/convert_with_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/convert_with_ai.py
   > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/convert_with_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 3 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/convert_with_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/convert_with_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
   > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/convert_with_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
@@ -463,12 +463,12 @@
 ### peer-review — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -493,12 +493,12 @@
 ### pptx-posters — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -523,12 +523,12 @@
 ### research-grants — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -553,12 +553,12 @@
 ### research-lookup — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 6 files
-  > Environment variable access with network calls in examples.py, research_lookup.py, lookup.py, scripts/generate_schematic_ai.py, scripts/research_lookup.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/research_lookup.py, examples.py, research_lookup.py, lookup.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in lookup.py, research_lookup.py, examples.py, scripts/generate_schematic.py, scripts/research_lookup.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/research_lookup.py, examples.py, research_lookup.py, scripts/generate_schematic_ai.py, lookup.py, scripts/generate_schematic.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 6 files
-  > Multi-file exfiltration chain detected: examples.py, research_lookup.py, lookup.py, scripts/generate_schematic_ai.py, scripts/research_lookup.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → research_lookup.py, scripts/generate_schematic_ai.py, scripts/research_lookup.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/research_lookup.py, examples.py, research_lookup.py, lookup.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: lookup.py, research_lookup.py, examples.py, scripts/generate_schematic.py, scripts/research_lookup.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → research_lookup.py, scripts/research_lookup.py, scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/research_lookup.py, examples.py, research_lookup.py, scripts/generate_schematic_ai.py, lookup.py, scripts/generate_schematic.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -613,12 +613,12 @@
 ### scholar-evaluation — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -643,12 +643,12 @@
 ### scientific-critical-thinking — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -673,12 +673,12 @@
 ### scientific-schematics — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -703,12 +703,12 @@
 ### scientific-slides — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 4 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py, scripts/generate_slide_image_ai.py, scripts/generate_slide_image.py
-  > **Remediation:** Review data flow across files: scripts/generate_slide_image_ai.py, scripts/generate_schematic_ai.py, scripts/generate_slide_image.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py, scripts/generate_slide_image.py
+  > **Remediation:** Review data flow across files: scripts/generate_slide_image.py, scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 4 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py, scripts/generate_slide_image_ai.py, scripts/generate_slide_image.py collect data → scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py → scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_slide_image_ai.py, scripts/generate_schematic_ai.py, scripts/generate_slide_image.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py, scripts/generate_slide_image.py collect data → scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py → scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_slide_image.py, scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/generate_slide_image_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -753,12 +753,12 @@
 ### scientific-writing — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 3 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_image.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/generate_image.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 3 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py, scripts/generate_image.py → scripts/generate_schematic_ai.py, scripts/generate_image.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_image.py, scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py, scripts/generate_image.py → scripts/generate_schematic_ai.py, scripts/generate_image.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py, scripts/generate_image.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -783,12 +783,12 @@
 ### treatment-plans — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
@@ -813,12 +813,12 @@
 ### venue-templates — 🔴 CRITICAL
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_ENV_VAR_EXFILTRATION` — Cross-file env var exfiltration: 2 files
-  > Environment variable access with network calls in scripts/generate_schematic_ai.py, scripts/generate_schematic.py
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Environment variable access with network calls in scripts/generate_schematic.py, scripts/generate_schematic_ai.py
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **🔴 CRITICAL** `BEHAVIOR_CROSSFILE_EXFILTRATION_CHAIN` — Cross-file exfiltration chain: 2 files
-  > Multi-file exfiltration chain detected: scripts/generate_schematic_ai.py, scripts/generate_schematic.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
-  > **Remediation:** Review data flow across files: scripts/generate_schematic_ai.py, scripts/generate_schematic.py
+  > Multi-file exfiltration chain detected: scripts/generate_schematic.py, scripts/generate_schematic_ai.py collect data → scripts/generate_schematic_ai.py → scripts/generate_schematic_ai.py transmit to network
+  > **Remediation:** Review data flow across files: scripts/generate_schematic.py, scripts/generate_schematic_ai.py
 
 - **⚪ INFO** `LLM_ANALYSIS_FAILED` — LLM analysis failed
   > The LLM analyzer encountered an error and could not complete semantic analysis: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=MiniMax-M2.7
